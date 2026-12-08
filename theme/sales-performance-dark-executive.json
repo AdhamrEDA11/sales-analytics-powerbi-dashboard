@@ -1,0 +1,113 @@
+{
+  "name": "Sales Performance \u2014 Dark Executive",
+  "dataColors": [
+    "#2196F3",
+    "#20C997",
+    "#FFB13B",
+    "#9B6BDB",
+    "#8AB4D8",
+    "#5C8DB8",
+    "#3A6EA5",
+    "#D7E3F0"
+  ],
+  "background": "#061A2F",
+  "foreground": "#F4F8FC",
+  "tableAccent": "#2196F3",
+  "good": "#20C997",
+  "neutral": "#FFB13B",
+  "bad": "#E76F51",
+  "minimum": "#0B2948",
+  "center": "#2196F3",
+  "maximum": "#8AB4D8",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 24,
+      "color": "#F4F8FC"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 16,
+      "color": "#F4F8FC"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#D7E3F0"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#D7E3F0"
+    },
+    "smallLabel": {
+      "fontFace": "Segoe UI",
+      "fontSize": 9,
+      "color": "#8AB4D8"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#08243F"
+              }
+            },
+            "transparency": 4
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#1D4D78"
+              }
+            },
+            "radius": 8,
+            "transparency": 0
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 14,
+            "color": {
+              "solid": {
+                "color": "#F4F8FC"
+              }
+            }
+          }
+        ],
+        "categoryLabels": [
+          {
+            "show": true,
+            "fontFamily": "Segoe UI",
+            "fontSize": 10,
+            "color": {
+              "solid": {
+                "color": "#D7E3F0"
+              }
+            }
+          }
+        ],
+        "labels": [
+          {
+            "show": true,
+            "fontFamily": "Segoe UI",
+            "fontSize": 10,
+            "color": {
+              "solid": {
+                "color": "#F4F8FC"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
