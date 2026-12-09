@@ -97,3 +97,7 @@ Every figure on this page and in the case study was read off the report screensh
 ---
 
 Adham Reda · data analyst · built in Power BI Desktop
+
+---
+
+Code in this repository is [MIT licensed](LICENSE). The written documents and images are © 2026 Adham Reda.
