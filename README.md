@@ -71,7 +71,7 @@ Seven tables: `factSales` with eighteen columns, `Dimproduct`, `Dimteritory`, `D
 
 **The revenue is concentrated.** Bikes are $24.23M of the $30.09M total, 80.54%. Components add $4.85M (16.12%), clothing $741,654.79 (2.47%) and accessories $260,626.72 (0.87%). The four categories add up to the total exactly.
 
-**Two territories carry more than half.** Canada is $10,591,829.81 (35.20%) and Northwest $6,152,663.51 (20.45%). France ($4,607,537.93, 15.31%) follows, and the top five together are 91.91% on the table's total row. The fourth row, United Kingdom, is clipped by the table edge in the screenshot, so no figure is quoted for it here. Central is $33,863.29, 0.11% of the total.
+**Two territories carry more than half.** Canada is $10,591,829.81 (35.20%) and Northwest $6,152,663.51 (20.45%). France ($4,607,537.93, 15.31%) follows, and the top five together are 91.91% on the table's total row. The fourth row, United Kingdom, is partly cut off by the table edge in `images/04-territory-performance.png`, but its figures can still be read there: $4,279,008.82, 14.22% (about $4.3M on the overview chart). Central is $33,863.29, 0.11% of the total.
 
 **Order status is spread across six states.** Of 1,465 orders, the status donut labels approved 396 (27.03%), in process 392 (26.76%), shipped 374 (25.53%), cancelled 137 (9.35%), rejected 117 (7.99%) and backordered 49 (3.34%). Those six add up to 1,465, and only a quarter of them have shipped.
 
@@ -88,7 +88,7 @@ The report is a Power BI Desktop file, so rebuilding it needs the same extract a
 - **One figure to read carefully.** Orders & Operations reports an average delivery of 7.00 days and 100.00% on time. The fact table holds an order date, a due date and a ship date, but no delivered date, so the on-time figure is measured against the due date rather than against when an order actually arrived. It is worth knowing before quoting the 100%.
 - **No published dataset.** The report was built in Power BI Desktop; there is no published dataset or scheduled refresh.
 - **The screenshots are the record.** Every figure here was read off them, taken on 9 September 2026 with the report date of that day, so the numbers are as of that extract.
-- **One clipped row.** The United Kingdom row in the territory table is cut off at the table edge in the screenshot, so its figure is not quoted anywhere in this repository.
+- **One partly clipped row.** The United Kingdom row in the territory table is cut off at the table edge in `images/04-territory-performance.png`. The figures that show ($4,279,008.82 and 14.22%) are read from that partly visible row, so check them against the report before quoting them elsewhere.
 
 ## Where the numbers come from
 
