@@ -6,6 +6,18 @@
 
 A five-page Power BI report over a sales extract: 1,465 orders, 85,866 units and 250 products, spread across eight territories and six order statuses. One fact table and five dimensions behind it, nineteen DAX measures driving the cards, and a dark executive theme applied across every page.
 
+![The overview page of the five-page report.](images/01-overview.png)
+
+*The overview page of the five-page report.*
+
+**The question.** How much is selling and where, which products carry the revenue, and how do the orders themselves behave from approval to shipping?
+
+**What it found.**
+- Bikes are $24.23M of the $30.09M total, 80.54%, and two territories, Canada and Northwest, carry more than half of it.
+- Only a quarter of the 1,465 orders have shipped, with 137 cancelled and 117 rejected.
+
+**Running it.** The report is a Power BI file that is not published here; the theme is in `theme/`, the measures and page notes are in the README, and the screenshots are the pages as built.
+
 ## At a glance
 
 | | |
