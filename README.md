@@ -10,6 +10,9 @@ A five-page Power BI report over a sales extract: 1,465 orders, 85,866 units and
 
 *The overview page of the five-page report.*
 
+**Dashboard PDF:** [`dashboard/Sales-Analytics-Dashboard.pdf`](dashboard/Sales-Analytics-Dashboard.pdf) · Static PDF of the 5-page Power BI report, exported 11 December 2026.
+
+
 **The question.** How much is selling and where, which products carry the revenue, and how do the orders themselves behave from approval to shipping?
 
 **What it found.**
